@@ -67,7 +67,10 @@ async def main() -> None:
                         check_extended_paths=check_extended,
                     )
                     if result.get("status") == "ok":
-                        charge_result = await Actor.charge(event_name=AUDIT_EVENT_NAME, count=1)
+                        try:
+                            charge_result = await Actor.charge(event_name=AUDIT_EVENT_NAME, count=1)
+                        except Exception:
+                            charge_result = None
                         await Actor.push_data(result)
                         rows_for_report.append(result)
                         summary["auditedOk"] += 1
