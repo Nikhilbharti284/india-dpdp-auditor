@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "India DPDP 2027 Compliance & Security Audit Output",
+  "description": "Per-website India DPDP Rules 2025 readiness scores, grades, grievance emails, security headers, cookies, trackers, AI crawler rules, and executive HTML report.",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "DPDP & Security Audit Results",
+      "description": "Dataset rows containing per-website scores, grades, grievance contacts, trackers, and top fixes.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "reportHtml": {
+      "type": "string",
+      "title": "Executive HTML Report",
+      "description": "Printable HTML summary report saved in the default Key-Value Store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/REPORT.html"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run Summary JSON",
+      "description": "Aggregate run counts and grade breakdown.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}
