@@ -1,0 +1,46 @@
+{
+  "title": "India DPDP 2027 & Privacy Readiness Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs or Domains to Audit",
+      "type": "array",
+      "description": "Public website URLs or bare domains (e.g., https://zerodha.com or razorpay.com). Unreachable URLs are never charged.",
+      "editor": "stringList",
+      "prefill": [
+        "https://zerodha.com",
+        "https://razorpay.com"
+      ],
+      "example": [
+        "https://zerodha.com",
+        "https://razorpay.com"
+      ]
+    },
+    "checkExtendedPaths": {
+      "title": "Check Fallback Privacy, Grievance, security.txt & llms.txt Paths",
+      "type": "boolean",
+      "description": "Probe standard public paths (/privacy-policy, /grievance, /.well-known/security.txt, /llms.txt) when not linked on the homepage.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Parallel Workers",
+      "type": "integer",
+      "description": "Number of websites audited in parallel (1 to 10).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "timeoutSecs": {
+      "title": "HTTP Timeout (seconds)",
+      "type": "integer",
+      "description": "Per-request HTTP timeout in seconds (5 to 30).",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 30
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

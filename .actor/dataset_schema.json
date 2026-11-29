@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "DPDP 2027 & Security Readiness Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "grade",
+          "dpdpReadinessScore",
+          "riskLevel",
+          "trackerCount",
+          "insecureCookieCount",
+          "privacyPolicyUrl",
+          "grievanceEmail",
+          "topFix",
+          "status"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "grade": { "label": "Grade", "format": "text" },
+          "dpdpReadinessScore": { "label": "Score (0-100)", "format": "number" },
+          "riskLevel": { "label": "Risk", "format": "text" },
+          "trackerCount": { "label": "Trackers", "format": "number" },
+          "insecureCookieCount": { "label": "Weak Cookies", "format": "number" },
+          "privacyPolicyUrl": { "label": "Privacy Policy", "format": "link" },
+          "grievanceEmail": { "label": "Grievance / DPO Email", "format": "text" },
+          "topFix": { "label": "Top Priority Fix", "format": "text" },
+          "status": { "label": "Status", "format": "text" }
+        }
+      }
+    }
+  }
+}

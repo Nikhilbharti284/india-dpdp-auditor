@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "india-dpdp-2027-security-auditor",
+  "title": "India DPDP 2027 Compliance, JS Secret-Leak & AI Tracker Auditor",
+  "description": "Industry-grade HTTP auditor for India DPDP Rules 2025 (May 13, 2027 deadline), exposed public JS API keys, cookie & header security, Indian D2C trackers, and AI crawler policies.",
+  "version": "2.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "dockerfile": "./Dockerfile",
+  "input": "./input_schema.json",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
