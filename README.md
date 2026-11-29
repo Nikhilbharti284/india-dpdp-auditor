@@ -44,7 +44,7 @@ With India's **DPDP Rules 2025 Phase 2 (Consent Managers)** live since November 
   "dpdpReadinessScore": 46,
   "grade": "D",
   "riskLevel": "High",
-  "privacyPolicyUrl": "[https://example.in/privacy-policy/](https://example.in/privacy-policy/)",
+  "privacyPolicyUrl": "https://example.in/privacy-policy/",
   "grievanceEmail": "dpo@example.in",
   "trackerCount": 3,
   "insecureCookieCount": 1,
@@ -65,12 +65,12 @@ With India's **DPDP Rules 2025 Phase 2 (Consent Managers)** live since November 
 **Required packages** (listed in `requirements.txt`): `apify`, `httpx`, `beautifulsoup4` (plus `pytest` for running tests).
 
 ```bash
-git clone [https://github.com/Nikhilbharti284/india-dpdp-auditor.git](https://github.com/Nikhilbharti284/india-dpdp-auditor.git)
+git clone https://github.com/Nikhilbharti284/india-dpdp-auditor.git
 cd india-dpdp-auditor
 pip install -r requirements.txt
 
 # Run a live local audit on any websites
-python3 -m src --local [https://zerodha.com](https://zerodha.com) [https://razorpay.com](https://razorpay.com)
+python3 -m src --local https://zerodha.com https://razorpay.com
 
 # Run automated tests
 pip install pytest
